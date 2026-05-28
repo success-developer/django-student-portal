@@ -22,3 +22,4 @@ urlpatterns = [
     path('',include('student.urls')),
 ]
 
+z
